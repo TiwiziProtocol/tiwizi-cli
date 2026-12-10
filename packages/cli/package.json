@@ -1,0 +1,31 @@
+{
+  "name": "@volunteer-protocol/cli",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "tiwizi": "./bin/tiwizi.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "bin",
+    "assets",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "dependencies": {
+    "@volunteer-protocol/core": "0.1.0",
+    "@volunteer-protocol/issuer": "0.1.0",
+    "@volunteer-protocol/verifier": "0.1.0",
+    "@volunteer-protocol/sdk": "0.1.0"
+  }
+}
